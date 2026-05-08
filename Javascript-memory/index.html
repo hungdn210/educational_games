@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+        width: 1200px;
+        margin: 0px auto;
+        background-color:#D4F5F6;
+    }
+    </style>
+    <meta charset="utf-8">
+    <title>A funny game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+    </head>
+<body>
+    <!--<script> alert('hello, welcome to my new game!!! \n \n      Are you ready to play my game?'); </script>-->
+    <h2 style="position:relative; top:20px;">MEMORY CHALLENGE</h2>
+    <div>                                   <!--edit user name -->
+        <input maxlength = "7" style="float:clear;margin-top:40px;padding:15px;padding-right:20px; "type="text" placeholder="Write your name here..." id="myInput" required>
+        <button id="myStart" style="border-radius:30px;font-size:30px;position:relative;top:120px;right:100px;padding:30px;padding-right:25px;background-color:#D2E1EE;"type="button" onclick="getInputValue();">Start</button>
+    </div>
+    <script> outputScore();</script>
+    <audio id="sound1" src="C3.mp3" valume="0" ></audio>
+    <audio id="sound2" src="C4.mp3" valume="1"></audio>
+    <audio id="sound3" src="E3.mp3" valume="1"></audio>
+    <audio id="sound4" src="G3.mp3" valume="1"></audio>
+    <div id="boxes">
+        <button id="box-1" onclick="sounds1()">
+            <p>up</p>
+        </button><br>
+        <button id="box-2" onclick="sounds2()">
+            <p>left</p>
+        </button>
+        <button id="black-box">
+            <p>black</p>
+        </button>
+        <button id="box-3" onclick="sounds3()">
+            <p>right</p>
+        </button><br>
+        <button id="box-4" onclick="sounds4()">
+            <p>bottom</p>
+        </button>
+    </div>
+    <div id="edit-outputName">
+        <p style="float:left;position:relative;left:20px;bottom:10px;"> Your score:</p>
+        <p id ="temp" style="float:left;position:relative;left:40px;bottom:10px;"><script style >outputScore();</script></p>
+    </div>
+    <div id="edit-outputName-1">
+        <p id="nameUser" style="float:left;position:relative;left:20px;bottom:10px;"> Your best score:</p>
+        <p id ="temp-1" style="float:left;position:relative;left:40px;bottom:10px;"><script style >outputHighScore();</script></p>
+    </div>
+    <div style ="width:800px;height:50px;margin-top:200px;margin-left:150px;text-align:center">
+        <h2 style="position:relative;top:30px;">You can overcome this CHALLENGE when your score is 15!</h2>
+    </div>
+</body>
+</html>

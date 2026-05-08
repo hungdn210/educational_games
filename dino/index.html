@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dino game</title>
+    <style>
+      body {
+        width: 1200px;
+        margin: 0px auto;
+      }
+    </style>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body onload="start(5)">
+    <canvas class="canvas" width="1200px" height="400px"></canvas>
+    <div id="score">
+      <p style="float: left;">High Score: </p>
+      <p id="highScore" style="float: left; margin-left: 10px;">0</p>
+      <p style="float: left; margin-left: 20px;">My Score:  </p>
+      <p id="myScore" style = "float: left;margin-left: 10px;"> 0</p>
+    </div>
+    <div id="restart">
+      <h1 id="h1Start">GAME OVER</h1>
+      <button id="buttonStart" onclick ="start(runCactus)">Restart</button>
+    </div>
+    <div id="level">
+      <span id="spanLevel">Level: </span>
+      <button class="button" id="easy" onclick="start(5)">Easy</button>
+      <button class="button" id="normal" onclick="start(6)">Normal</button>
+      <button class="button" id="hard" onclick="start(7)">Hard</button>
+    </div>
+  </body>
+  <script src="cloud.js"></script>
+  <script src="cactus.js"></script>
+  <script src="dinosaur.js"></script>
+  <script src="createAll.js"></script>
+  <script src="script.js"></script>
+</html>

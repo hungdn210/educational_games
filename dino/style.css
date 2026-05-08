@@ -1,0 +1,47 @@
+  <style>
+    body {
+      border: 10px solid black;
+    }
+    .canvas {
+      background-color: white;
+      margin-top: 50px;
+      border-radius: 20px;
+    }
+    #score {
+      font-family: tahoma;
+      position: relative;
+      bottom: 400px;
+      left: 850px;
+    }
+    #restart h1 { 
+      position: relative; 
+      bottom: 350px;
+      left: 210px;
+    }
+    #restart button {
+      font-size: 25px;
+      border: 5px solid black;
+      border-radius: 10px;
+      position: relative; 
+      bottom: 320px;
+      left: 490px;
+    }
+    #level {
+      position: relative;
+      right: 200px;
+      bottom: 500px;
+      font-family: arial;
+      width: 100px;
+      height: 155px;
+    }
+    #level span {
+      font-family: arial;
+      font-size: 20px;
+    }
+    .button {
+      position: relative;
+      top: 20px;
+      width: 80px;
+      height: 35px;
+    }
+  </style>

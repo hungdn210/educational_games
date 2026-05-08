@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hexagon game</title>
+    <style>
+      body {
+        background-color: #ccc;
+        width: 1200px;
+        margin: 0px auto;
+      }
+      .myCanvas { 
+        background-color: black;
+        margin-top: 100px;
+        margin-left: 80px;
+        border: 5px solid black;
+      }
+      #scoreUser2 {
+        /* position: relative;
+        bottom: 300px;
+        right: 170px; */
+        font-size:50px;
+      }
+      #scoreUser1 {
+        position: relative;
+        font-size: 50px;
+      }
+      #user1 {
+        margin-left: 1100px;
+        position: relative;
+        bottom: 110px;
+      }
+    </style>
+  </head>
+  <body onload="start()">
+    <canvas class="myCanvas" width="1015px" height="500px"></canvas>
+    <!--<button onclick = "start()"></button>-->
+    <div id="user2">
+      <p id = "scoreUser2"></p>
+    </div>
+    <div id="user1">
+      <p id = "scoreUser1"></p>
+    </div>
+  </body>
+  <script src="bush.js"></script>
+  <script src="food.js"></script>
+  <script src="checkPlace.js"></script>
+  <script src="checkPlace2.js"></script>
+  <script src="character1.js"></script>
+  <script src="character2.js"></script>
+  <script src="script.js"></script>
+</html>
+</html>

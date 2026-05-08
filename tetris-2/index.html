@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris game</title>
+  <style>
+    body {
+      width: 1200px;
+      margin: 0px auto;
+      text-align: center;
+      background-color: gray;
+    }
+    .myCanvas {
+      background-color: black;
+      border: 5px solid white;
+      margin-top: 50px;
+    }
+    #start {
+      font-size: 30px;
+      position: relative;
+      bottom: 300px;
+      left: 300px;
+    }
+    #setUpScore {
+      width: 150px;
+      height: 80px;
+      background-color: black;
+      position: relative;
+      bottom: 600px;
+      left: 100px;
+    }
+    #setUpScore p{
+      font-size: 20px; 
+      line-height: 20px;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <canvas class="myCanvas" width = "400px" height = "600px"></canvas>
+  <div>
+    <button id="start" onclick = "start()">start</button>
+  </div>
+  <div id="setUpScore">
+    <p> Your Score:</p>
+    <p id ="myScore"> 0</p>
+  </div>
+</body>
+<script src="checkWin.js"></script>
+  <script src="checkPlace.js"></script>
+  <script src="cube.js"></script>
+  <script src = "setCube.js"></script>
+  <script src = "script.js"></script>
+</html>

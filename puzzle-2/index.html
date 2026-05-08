@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puzzle</title>
+  <style>
+    body {
+      background-color:black;
+    } 
+    .myCanvas {
+      margin-top: 100px;
+      margin-left: 200px;
+      background-color: black;
+      border: 1px solid black;
+    }
+    #startGame {
+      width: 150px;
+      height: 75px;
+      background-color: white;
+      position: relative; 
+      border-radius: 10%;
+      bottom: 350px;
+      left: 100px;
+    }
+    #startGame p {
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <canvas class="myCanvas" width = "840px" height = "600px"></canvas>
+  <button onclick ="start()" id ="startGame">
+    <p>Start</p>>
+  </button>
+</body>
+<script src="square.js"></script>
+<script src="script.js"></script>
+</html>

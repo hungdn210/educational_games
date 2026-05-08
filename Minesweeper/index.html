@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Minesweeper</title>
+  <style>
+    body {
+      background-color: black;
+      margin: 0px auto;
+      text-align: center;
+    } 
+    #main {
+      width: 450px;
+      position: absolute;
+      margin-top: 200px;
+      margin-left: 300px;
+    }
+    #canvasManage {
+      background-color: red;
+    }
+    #canvasMain {
+      background-color: white;
+    }
+    #startButton {
+      width: 100px;
+      height: 70px;
+      background-color: white;
+      border: solid 5px blue;
+      border-radius: 5%;
+      position: relative;
+      bottom: 300px;
+      left: 600px;
+    }
+    #startButton p{
+      font-size: 25px;
+      line-height: 0px;
+    }
+  </style>
+</head>
+<body>
+  <div id="main">
+    <canvas id="canvasManage" width="750" height= "50"></canvas>
+    <canvas id="canvasMain" width="750" height="450"></canvas>
+    <button id="startButton"  onclick = "start();">
+      <p>Start</p>
+    </button>
+  </div>
+</body>
+<script src="board.js"></script>
+<script src="script.js"></script>
+</html>

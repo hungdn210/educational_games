@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>A funny game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+    </head>
+<body>
+    <!--<script> alert('hello, welcome to my new game!!! \n \n   <B>   Are you ready to play my game?</B>'); </script>-->
+    <div>                                   <!--edit user name -->
+        <button style="padding:10px;padding-right:10px;background-color:#ccc;"type="button" onclick="getInputValue();">Start</button>
+    </div>
+    <audio id="sound1" src="C3.mp3" ></audio>
+    <audio id="sound2" src="C4.mp3" ></audio>
+    <audio id="sound3" src="E3.mp3" ></audio>
+    <audio id="sound4" src="G3.mp3" ></audio>
+    <div id="edit-outputName">
+        <p style="float:left;position:relative;left:20px;bottom:10px;"> Your score:</p>
+        <p id ="temp" style="position:relative;left:40px;float:left;bottom:10px;"><script style >outputScore();</script></p>
+    </div>
+    
+</body>
+</html>

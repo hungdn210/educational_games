@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sap xep</title>
+  <style>
+    body {
+      width: 1200px;
+      margin: 0px auto;
+      background-color: black;
+    }
+    .canvas {
+      margin-top: 30px;
+      display: inline-block;
+      border: 10px solid #aaa;
+    }
+    #start {
+      width: 120px;
+      height: 90px;
+      background-color: white;
+      position: relative;
+      bottom: 275px;
+      left: 50px;
+      border: 10px solid blue;
+      border-radius: 30px;
+    }
+  </style>
+</head>
+<body>
+  <canvas class="canvas" width="325px" height="550px"></canvas>
+  <button id="start" onclick="startGame()">
+    <h2 style="font-size: 22px; font-family: tahoma; text-align: center;">Start</h2>
+  </button>
+  <script src="end.js"></script>
+  <script src="checkWin.js"></script>
+  <script src="clear.js"></script>
+  <script src="checkPlace.js"></script>
+  <script src="draw.js"></script>
+  <script src="runCube.js"></script>
+  <script src="setValueCube.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

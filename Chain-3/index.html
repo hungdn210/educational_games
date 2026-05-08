@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head> 
+  <title>Chain Reaction</title>
+  <style> 
+    body {
+      width: 100%; 
+      height: 100%;
+      margin: 0px auto;
+      background-color: black;
+    }
+    .myCanvas {
+      display: block;
+      margin: auto;
+      margin-top: 100px;
+      background-color: black;
+    }
+    #startButton {
+      width: 150px;
+      height: 100px;
+      font-family: tahoma;
+      font-size: 30px;
+      position: relative;
+      bottom: 400px;
+      left: 900px;
+    }
+  </style>
+  
+</head>
+<body>
+  <canvas class="myCanvas" width = "960px" height = "640px"></canvas>
+  <button onclick = "start()" id ="startButton">Start</button> 
+</body> 
+  <script src="manageTime.js"></script>
+  <script src="manageBooms.js"></script>
+  <script src="manageComputer.js"></script>
+  <script src="script.js"></script>
+</html>

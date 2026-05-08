@@ -1,0 +1,211 @@
+<style>
+    body {
+      width: 1000px;
+      margin: 0px auto;
+    }
+    #mainBox {
+      width: 399px;
+      height: 399px;
+      display: grid;
+      grid-template-columns: auto auto auto;
+      margin-left: 100px;
+    }
+    .firstX {
+      position: relative;
+      height: 70px;
+      width: 70px;
+      left: 30px;
+      opacity: 0;
+      top:30px;
+    }
+    .box {
+      width: 133px;
+      height: 133px;
+      background-color: white;
+    }
+    .box:hover .firstX{
+      opacity: 0.3;
+    }
+    #x1Appear-1 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-2 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-3 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-4 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-5 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-6 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-7 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-8 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #x1Appear-9 {
+      height: 70px;
+      width: 70px;
+      position: relative;
+      left: 30px;
+      opacity: 0;
+      bottom: 41px;
+    }
+    #o-1 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-2 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-3 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-4 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-5 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-6 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-7 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-8 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #o-9 {
+      height:110px;
+      width:110px;
+      margin-top:10px;
+      margin-left:10px;
+      position: relative;
+      bottom: 145px;
+      opacity: 0;
+    }
+    #startGame {
+      width: 200px;
+      height: 150px;
+      position: relative;
+      bottom: 250px;
+      left: 200px;
+      font-size: 40px;
+      line-height: 135px;
+      border : 5px solid black;
+      border-radius: 50px;
+    }
+    #scoreOfUser {
+      width: 150px;
+      height: 100px;
+      background-color: #eee;
+      border: 5px solid black;
+      border-radius: 30px;
+      margin-top:-50px;
+    }
+    #scoreOfAuto {
+      width: 150px;
+      height: 100px;
+      background-color: #eee;
+      border: 5px solid black;
+      border-radius: 30px;
+      position: relative; 
+      bottom: 110px;
+      left: 450px;
+    }
+  </style>

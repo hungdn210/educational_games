@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('Images/home/cau_rong.jpeg');
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+nav{ 
+  display: flex;
+  padding: 1.5% 6% 0% 6%;
+  justify-content: space-between;
+  align-items: center;
+}
+nav img { 
+  max-height: 15vh;
+  max-width: 15 vh;
+}
+.nav-links {
+  flex: 1;
+  text-align: right;
+}
+.nav-links ul li{
+  list-style: none;
+  display: inline-block;
+  padding: 8px 12px;
+  position: relative;
+}
+.nav-links ul li ::after {
+  content: ' ';
+  width: 0%;
+  height: 2px;
+  background: #f44336;
+  display: block;
+  margin: auto;
+  transition: 0.5s;
+}
+.nav-links ul li :hover::after {
+  width: 100%;
+}
+.nav-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.3em;
+  font-family: 'Poppins', sans-serif;
+}
+.text-box {
+  width: 90%;
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+.text-box h1 {
+  font-size: 60px;
+}
+.text-box p {
+  margin: 30px 0px 50px;
+  font-size: 1.5em;
+}
+.banner-contact {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid #fff;
+  padding: 12px 35px;
+  font-size: 1.45em;
+  background: transparent;
+  position: relative;
+  cursor: pointer;
+}
+.banner-contact:hover {
+  border: 1px solid #f44336;
+  background: #f44336;
+  transition: 0.7s;
+}
+@media(max-width: 700px) {
+  .text-box h1 {
+    font-size: 40px;
+  }
+  .nav-links ul li {
+    display: block;
+  }
+  .nav-links {
+    position: absolute;
+    background:#f44336;
+    height: 100vh;
+    width: 200px;
+    top: 0;
+    right: 0;
+    text-align: left;
+    z-index: 2;
+  }
+}
